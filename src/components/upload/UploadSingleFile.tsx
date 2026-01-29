@@ -87,7 +87,7 @@ export default function UploadSingleFile({
       </DropZoneStyle>
 
       {fileRejections.length > 0 && (
-        <RejectionFiles fileRejections={fileRejections} />
+        <RejectionFiles fileRejections={[...fileRejections]} />
       )}
 
       {helperText && helperText}

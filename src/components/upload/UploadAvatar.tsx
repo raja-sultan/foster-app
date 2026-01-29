@@ -128,7 +128,7 @@ export default function UploadAvatar({
       {helperText && helperText}
 
       {fileRejections.length > 0 && (
-        <RejectionFiles fileRejections={fileRejections} />
+        <RejectionFiles fileRejections={[...fileRejections]} />
       )}
     </>
   );
